@@ -1,69 +1,137 @@
 <img width="1536" height="1024" alt="ChatGPT Image Jun 30, 2026, 01_17_27 AM" src="https://github.com/user-attachments/assets/7b4592b0-2923-4434-981d-21d11e71c708" />
 
-# ✨ AI Dermatology Assistant
+```text
+╔══════════════════════════════════════════════════════╗
+                     AI DERMA
+              AI Dermatology Assistant
+╚══════════════════════════════════════════════════════╝
 
-An advanced AI-powered skincare analysis platform built to deliver intelligent facial insights, beauty-focused observations, and a seamless interactive skincare experience.
+AI Derma is an intelligent dermatology assistant designed to
+analyze facial images and provide structured skincare insights.
 
-Designed with a modern interface and smart image analysis, the platform helps users understand visible skin conditions and receive personalized AI-assisted recommendations in seconds.
+It combines computer vision with AI to help users better
+understand visible skin characteristics and continue the
+conversation through an integrated assistant.
 
-## 🚀 Features
+────────────────────────────────────────────────────────
 
-### 🧠 AI Facial Skin Analysis
+FEATURES
 
-Upload a facial image and receive detailed AI-generated observations based on visible skin texture, tone appearance, and overall facial presentation.
+• Face Image Analysis
+• Skin Overview
+• Skin Type Detection
+• Sensitivity Assessment
+• Texture Evaluation
+• Hydration Insights
+• Visible Concern Detection
+• Personalized Care Guidance
+• AI Assistant
+• Follow-up Conversations
+• Analysis Console
+• Responsive Interface
 
-### 🌿 Personalized Skincare Recommendations
+────────────────────────────────────────────────────────
 
-Receive tailored skincare guidance powered by intelligent analysis for a more personalized beauty-care experience.
+WORKFLOW
 
-### 💎 Beauty & Facial Harmony Insights
+Upload Image
 
-Advanced visual analysis provides facial balance insights, proportion observations, and harmony-based scoring.
+        ↓
 
-### 💬 Interactive AI Assistant
+AI Analysis
 
-A smart built-in assistant helps answer skincare questions and provides AI-guided beauty recommendations instantly.
+        ↓
 
-### 📷 Secure Image Upload
+Skin Assessment
 
-A clean and simple upload experience designed for fast analysis and smooth user interaction.
+        ↓
 
-### 🎨 Modern Responsive Design
+Insights & Recommendations
 
-A polished responsive interface optimized across desktop and mobile devices.
+        ↓
 
-### ⚡ Intelligent Real-Time Results
+Continue with AI Assistant
 
-Fast AI-powered processing delivers instant analysis and personalized feedback.
+────────────────────────────────────────────────────────
 
-## 🌍 Overview
+TECHNOLOGY
 
-AI Dermatology Assistant combines skincare technology with intelligent image analysis to create a clean and interactive beauty-tech platform.
+Frontend
+• Next.js
+• React
+• TypeScript
+• Tailwind CSS
 
-Users can upload facial images, receive instant insights, explore personalized recommendations, and interact with an AI assistant through a modern experience.
+AI
+• Vision Language Model
+• Image Understanding
+• Conversational AI
 
-Built for innovation, experimentation, and educational beauty-tech applications.
+Deployment
+• Vercel
 
-## 🛠️ Quick Start
+────────────────────────────────────────────────────────
 
-```bash
-git clone https://github.com/MHR-GEEK/MHR-projects-main.git
-pip install -r requirements.txt
-python app.py
+INTERFACE
+
+• Clean Layout
+• Dark Theme
+• Responsive Design
+• Smooth Interactions
+• Accessible Components
+
+────────────────────────────────────────────────────────
+
+PROJECT STRUCTURE
+
+app/
+components/
+lib/
+hooks/
+public/
+styles/
+
+────────────────────────────────────────────────────────
+
+INSTALLATION
+
+git clone <repository>
+
+cd ai-derma
+
+npm install
+
+npm run dev
+
+────────────────────────────────────────────────────────
+
+ENVIRONMENT
+
+AI_PROVIDER=
+AI_MODEL=
+AI_API_KEY=
+
+────────────────────────────────────────────────────────
+
+DISCLAIMER
+
+AI Derma is intended for educational and informational
+purposes only.
+
+It is not a medical device and does not replace diagnosis,
+treatment, or advice from a licensed dermatologist or
+healthcare professional.
+
+────────────────────────────────────────────────────────
+
+STATUS
+
+Version      1.0
+Platform     Web
+Deployment   Vercel
+Theme        Dark
+
+────────────────────────────────────────────────────────
+
+Built by HARYX
 ```
-
-## 💻 Tech Stack
-
-- 🐍 Python
-- 🌐 Flask
-- 🎨 HTML / CSS / JavaScript
-- 🤖 AI Image Analysis
-
-## ⚠️ Disclaimer
-
-For educational and beauty-tech purposes only.  
-Not intended as medical or clinical diagnosis.
-
-## 👨‍💻 Author
-
-**HARYX**
