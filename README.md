@@ -1,4 +1,5 @@
-<img width="941" height="1672" alt="ai derma banner" src="https://github.com/user-attachments/assets/1d57d3f7-cacb-4dae-b389-54836b0228b6" />
+<img width="1536" height="1024" alt="ChatGPT Image Jun 30, 2026, 01_17_27 AM" src="https://github.com/user-attachments/assets/7b4592b0-2923-4434-981d-21d11e71c708" />
+
 # ✨ AI Dermatology Assistant
 
 An advanced AI-powered skincare analysis platform built to deliver intelligent facial insights, beauty-focused observations, and a seamless interactive skincare experience.
