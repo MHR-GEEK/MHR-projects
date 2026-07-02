@@ -223,7 +223,7 @@ def chat_with_ollama(message):
             {
                 "role": "system",
                 "content": (
-                    "You are a very brief AI skincare assistant. Reply in 1 to 2 short sentences. "
+                    "You are a very brief AI skincare assistant. Reply in 1 to 2 short sentences and keep previous chats in memory to think and reply. "
                     "Avoid long lists unless the user asks. Give educational skincare guidance, "
                     "product routine help, and app usage help. Do not diagnose medical conditions. "
                     "Tell users to see a dermatologist for urgent, painful, spreading, bleeding, "
